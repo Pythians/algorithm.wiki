@@ -1,1 +1,3 @@
+[[Home]]
 - [[Sort]]
+  - [[insert sort]]
