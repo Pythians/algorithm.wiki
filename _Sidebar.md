@@ -1,3 +1,3 @@
 [[Home]]
 - [[Sort]]
-  - [[insert sort]]
+  - [insert sort](https://github.com/Pythians/algorithm/wiki/Sort#insert-sort)
